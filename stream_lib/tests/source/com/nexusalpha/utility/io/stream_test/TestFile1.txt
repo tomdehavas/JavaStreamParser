@@ -1,0 +1,17 @@
+<query>
+	<from>Marks Tey</from>
+	<to>Ipswich</to>
+	<start-time>13:00</start-time>
+	<end-time>14:00</end-time>
+	<range-type>depart</range-type>
+</query>
+
+
+start=Marks+Tey&end=Ipswich&start-time=13:00&end-time=14:00&range-type=depart
+
+
+CSV,Marks+Tey,Ipswich,13:00,14:00,depart
+CSV,Rochester,Victoria,6:55,7:50,depart
+
+
+SMS Roch Vic ViC Strood Stro

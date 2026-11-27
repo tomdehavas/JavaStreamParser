@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+==============================================================================
+	This is an automaticaly generated file. DO NOT EDIT.
+==============================================================================
+-->
+
+<dist_desc name="java.utility.io.stream" version="1.0" buildnumber="40">
+  <compatibility>
+    <up_binary_from version="_none_"/>
+    <down_binary_to version="_none_"/>
+    <up_source_from version="_none_"/>
+    <down_source_to version="_none_"/>
+  </compatibility>
+  <interface_jars>
+    <jarfile name="libraries\stream_lib.jar"/>
+    <jarfile name="tests/libraries\stream_tests_lib.jar"/>
+  </interface_jars>
+</dist_desc>
