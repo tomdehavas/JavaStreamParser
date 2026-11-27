@@ -22,6 +22,7 @@ function windowTitle()
 
 <body bgcolor="white" onload="windowTitle();">
 
+THIS IS VERY OLD CODE FROM BEFORE 2005 AND HAS NOT BEEN LOOKED AT SINCE!
 
 <!-- ========= START OF TOP NAVBAR ======= -->
 <a name="navbar_top"><!-- --></a>
@@ -94,12 +95,13 @@ Class InputStreamParser</h2>
 For parsing input streams and feeding the results into output streams, arrays or strings.
 
  <b>Author:</b> Tom de Havas
- <br><b>Approval:</b> Chris Best or Ryan Baldwin
- <br><b>Circulation:</b> NAL Only
  </p><p>
  </p><h2>General Information</h2>
 
  <h3>Recent Changes</h3>
+ <p>
+ The last changes were made some time before 2005
+ </p><p>
 
  The addition of readPositionStore() and readPositionRestore() methods allow for re-parsing a stream.
  <p>
