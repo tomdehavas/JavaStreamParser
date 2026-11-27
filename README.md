@@ -1,4 +1,4 @@
-<h1>InputStreamParser - last looked at Fri Oct 01 11:54:50 BST 2004 </h1>
+<h1>InputStreamParser - last looked at 2004!</h1>
 <p>
 THIS IS VERY OLD CODE FROM BEFORE 2005 AND HAS NOT BEEN LOOKED AT SINCE!
 </p>
